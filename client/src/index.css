@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:wght@400;500&display=swap');
+
+
+*{
+  padding: 0;
+  margin: 0;
+  
+
+}
+/*font-family: "Poppins", sans-serif;*/
+/*font-family: "Playfair", serif;*/
+
+/*navbar css*/
+.navbar{
+  font-family:"Poppins", sans-serif ;
+  font-size: 17px;
+  
+  line-height: 26px;
+  text-transform: uppercase;
+  box-shadow:0 8px 6px -6px gray;
+  --webkit-box-shadow:0 8px 6px -6px gray;
+  
+  border-bottom: 0.5px solid gray;
+  }
+
+  .nav-link{
+    font-weight: 300 !important;
+  }
+  .navbar-nav{
+    gap: 15px;
+    text-decoration: none ;
+
+
+  }
+  .nav-link.active{
+    text-decoration: none;
+  }
+
+  .logoImage{
+    height: 77px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+    .logo{
+      background-color: aqua;
+    }
+  .collapse{
+    font-weight: 700;
+    font-family: 'roboto',sans-serif;
+    letter-spacing: 3px;
+    text-decoration: none;
+    
+  }
+  /*footer*/
+  .footer{
+    color: white;
+    background: linear-gradient(to right, #434343, #000000);
+    text-align: center;
+    justify-items: center;
+  }
+  .footer a {
+    text-decoration: none;
+    color: white;
+    display: inline;
+    column-gap: 2px;
+    
+  }
+  .footer a :hover{
+    background-color: aquamarine;
+  }
+  .contactus {
+  margin: 0;
+  padding: 0;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Register{
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  
+
+}
+.form{
+  background-color: #434343;
+  padding: 30px;
+  width: fit-content;
+  background-color: aliceblue;
+}
+.form button{
+  gap: 30px;
+   
+}
+.nav-bar{
+  background-color: rgb(237, 162, 41);
+}
+.login{
+  flex-direction: column;
+  display: flex;
+  background-color: #434343;
+  padding: 30px;
+  width: fit-content;
+  background-color: aliceblue;
+  justify-content: center;
+  text-align: center;
+  margin: auto;
+  margin-top: 44px
+}
+
+.dropdown-menu{
+  background-color: brown;
+}
+
+
+
+.product-link{
+  text-decoration: none !important;
+  color: black !important;
+}
+
+
+
+.card{
+  background-color: rgb(210, 62, 84);
+}
+.main-div{
+  background-color: rgb(221, 201, 213);
+}
